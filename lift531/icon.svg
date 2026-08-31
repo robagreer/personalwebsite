@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="531">
-  <rect width="512" height="512" fill="#12243a"/>
-  <g fill="none" stroke="#e45b35" stroke-width="20" stroke-linecap="square">
-    <path d="M104 256h304"/>
-    <path d="M128 200v112M152 176v160M360 176v160M384 200v112"/>
-  </g>
-  <text x="256" y="452" text-anchor="middle" fill="#f2f0e8"
-        font-family="Georgia, 'Times New Roman', serif" font-size="104" letter-spacing="2">531</text>
-</svg>
